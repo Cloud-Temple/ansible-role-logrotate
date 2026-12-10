@@ -1,5 +1,19 @@
 # [Ansible role logrotate](#logrotate)
 
+> [!WARNING]
+> This fork is archived and no longer maintained. Use the upstream role
+> [`robertdebock.logrotate`](https://galaxy.ansible.com/robertdebock/logrotate)
+> from Ansible Galaxy (2.12.2 or later).
+>
+> Every change made here was merged upstream:
+> [#3](https://github.com/robertdebock/ansible-role-logrotate/pull/3) (sharedscripts),
+> [#4](https://github.com/robertdebock/ansible-role-logrotate/pull/4) (user and group, 2.2.3) and
+> [#27](https://github.com/robertdebock/ansible-role-logrotate/pull/27) (hourly frequency, 2.11.0).
+>
+> The repository stays readable, so playbooks that still pin a commit of this
+> fork keep working: `a105a67` (branches `master` and `logrotate-user-group`)
+> and `cc39356` (branch `add_hourly`). Do not delete these branches.
+
 Install and configure logrotate on your system.
 
 |GitHub|GitLab|Downloads|Version|
